@@ -1,0 +1,20 @@
+/* make all images same size */
+img {
+    width: 120px;
+    height: 120px;
+    margin: 5px;
+    cursor: pointer;
+}
+
+/* favorites box */
+#favorites {
+    min-height: 130px;
+    border: 2px solid black;
+    margin-top: 10px;
+    padding: 10px;
+}
+
+/* action list */
+ul {
+    margin-top: 10px;
+}
